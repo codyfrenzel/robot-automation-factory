@@ -1,0 +1,19 @@
+[project]
+name = "package-sorting-challenge"
+version = "0.1.0"
+requires-python = ">=3.13"
+
+[project.scripts]
+package-sort = "package_sort:main"
+
+[tool.pytest.ini_options]
+addopts = "--cov=package_sort --cov-report=term-missing --cov-fail-under=100"
+
+[tool.coverage.run]
+branch = true
+
+[tool.coverage.report]
+show_missing = true
+exclude_lines = [
+    "if __name__ == .__main__.",
+]
